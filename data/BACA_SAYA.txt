@@ -1,0 +1,2 @@
+Taruh file PT referensi tiap unit di sini, nama persis seperti REF_PT di units_config.py.
+Unit tanpa file di sini: unggah file PT lewat panel 1 di aplikasi.
